@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: veriontrust-auditor
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: GEMINI_API_KEY
+        sync: false # Set securely in the Render dashboard

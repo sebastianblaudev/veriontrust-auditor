@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+
+# OSX
+.DS_Store
+
+# Temporary build folders
+dist/
+dist.zip
+domain-auditor-dist.zip
+
+# Generated Reports
+reports/*.pdf
+!reports/.gitkeep
+
+# IDEs
+.idea/
+.vscode/
